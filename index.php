@@ -1,3 +1,7 @@
+<?php
+$name = "Naraharisetti Khyathi Prasoona";
+$date = date("d-m-Y");
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,7 +41,7 @@
 
         
 
-        <h1>Naraharisetti Khyathi Prasoona</h1>
+        <h1><?php echo $name; ?></h1>
 
         <h2>Computer Science Engineering Student</h2>
 
